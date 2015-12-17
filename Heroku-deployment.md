@@ -1,3 +1,5 @@
+
+***
 How to deploy to heroku staging:-
 
 1. Login to heroku
@@ -12,4 +14,4 @@ Deploying to production:-
 
 1. Login to heroku
 2. Click on minditxyz app from dashboard.
-3. Click on ****promote to production from staging to push the code of staging to production.
+3. Click on ***promote to production*** from staging to push the code of staging to production.
