@@ -1,18 +1,5 @@
 Heroku Deployment
 
-Heroku Login Credentials:
-username: rupalig@thoughtworks.com
-password: heroku212535
-
-Mongolab Credentials:
-username: mindit
-email: rupalig@thoughtworks.com
-password: heroku212535
-db name: mindmaps
-Users: 
-name- mindit
- password- mindit
-
 Install Heroku toolbelt.
 
 Deployment steps(Through terminal):
