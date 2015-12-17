@@ -3,17 +3,17 @@ Heroku Deployment
 Install Heroku toolbelt.
 
 Deployment steps(Through terminal):
-1. heroku login
-2. git init
-3. git add .
-4. git commit -am “Your commit message”
-5. heroku buildpacks:set https://github.com/AdmitHub/meteor-buildpack-horse.git //If not set already
-6. heroku addons:create mongolab
-7. heroku config:set MONGO_URL=mongodb://mindit:mindit@ds027308.mongolab.com:27308/mindmaps //Use this only if the url is not set in your heroku account
-8. heroku config:set ROOT_URL=http://minditxyz.herokuapp.com
-9. heroku config:add ROOT_URL=http://www.mindit.xyz 
-10. git remote add heroku git@heroku.com:minditxyz.git
-11. git push heroku master
+1.  heroku login
+2.  git init
+3.  git add .
+4.  git commit -am “Your commit message”
+5.  heroku buildpacks:set https://github.com/AdmitHub/meteor-buildpack-horse.git //If not set already
+6.  heroku addons:create mongolab
+7.  heroku config:set MONGO_URL=mongodb://mindit:mindit@ds027308.mongolab.com:27308/mindmaps //Use this only if    the url is not set in your heroku account
+8.  heroku config:set ROOT_URL=http://minditxyz.herokuapp.com
+9.  heroku config:add ROOT_URL=http://www.mindit.xyz 
+10.  git remote add heroku git@heroku.com:minditxyz.git
+11.  git push heroku master
 
 Deployment steps (Through git repository)
 1. Select the app
